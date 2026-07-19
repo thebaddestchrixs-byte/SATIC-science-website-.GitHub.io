@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SATIC — Science and Technology Innovation Club</title>
+<meta name="description" content="SATIC is a student-run Science and Technology Innovation Club — hands-on projects, prototypes, and a community of builders.">
+<link rel="icon" href="assets/icon-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav" id="top">
+  <a class="nav__brand" href="#top">
+    <img src="assets/icon-mark.png" alt="SATIC bulb mark" class="nav__mark">
+    <span class="nav__word">SATIC</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#team">Team</a>
+    <a href="#join" class="nav__cta">Join the club</a>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#work">Work</a>
+  <a href="#team">Team</a>
+  <a href="#join" class="nav__cta">Join the club</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__inner">
+    <p class="eyebrow">Science &amp; Technology Innovation Club</p>
+    <h1 class="hero__headline">
+      Curiosity,<br>
+      <span class="hero__headline-accent">wired up.</span>
+    </h1>
+    <p class="hero__sub">
+      SATIC is a student community that turns half-formed ideas into working
+      prototypes — circuits, models, and small inventions built by hand,
+      one meeting at a time.
+    </p>
+    <div class="hero__actions">
+      <a href="#work" class="btn btn--primary">See the work</a>
+      <a href="#join" class="btn btn--ghost">Join the club</a>
+    </div>
+  </div>
+
+  <div class="hero__signature" aria-hidden="true">
+    <svg id="bulbSignature" viewBox="0 0 320 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- filament glow -->
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+          <stop offset="0%" stop-color="#F4D48C" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#F4D48C" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="bulbClip">
+          <path d="M160 20C95 20 52 66 52 128C52 172 74 202 96 226C112 244 120 258 120 282H200C200 258 208 244 224 226C246 202 268 172 268 128C268 66 225 20 160 20Z"/>
+        </clipPath>
+      </defs>
+
+      <circle id="glowCircle" cx="160" cy="150" r="140" fill="url(#glow)" opacity="0"/>
+
+      <!-- half fills clipped to bulb shape -->
+      <g clip-path="url(#bulbClip)">
+        <rect id="fillRed" x="52" y="20" width="108" height="270" fill="#BE3A2B"/>
+        <rect id="fillYellow" x="160" y="20" width="108" height="270" fill="#DDA130"/>
+      </g>
+
+      <!-- bulb outline -->
+      <path d="M160 20C95 20 52 66 52 128C52 172 74 202 96 226C112 244 120 258 120 282H200C200 258 208 244 224 226C246 202 268 172 268 128C268 66 225 20 160 20Z"
+            stroke="#17140F" stroke-width="7" stroke-linejoin="round"/>
+      <line x1="160" y1="20" x2="160" y2="290" stroke="#17140F" stroke-width="7"/>
+
+      <!-- base coil -->
+      <path d="M120 288H200" stroke="#17140F" stroke-width="7" stroke-linecap="round"/>
+      <path d="M126 306C126 306 140 296 160 306C180 316 194 306 194 306" stroke="#17140F" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M126 326C126 326 140 316 160 326C180 336 194 326 194 326" stroke="#17140F" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M132 346C132 346 144 338 160 346C176 354 188 346 188 346" stroke="#17140F" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+      <!-- filament sparks (brain squiggles), drawn as animated strokes -->
+      <g id="filaments" stroke="#17140F" stroke-width="4" stroke-linecap="round" fill="none">
+        <path class="fil" d="M84 110C96 104 96 122 108 116"/>
+        <path class="fil" d="M80 140C92 134 92 152 104 146"/>
+        <path class="fil" d="M88 170C100 164 100 182 112 176"/>
+        <path class="fil" d="M212 110C224 104 224 122 236 116"/>
+        <path class="fil" d="M216 140C228 134 228 152 240 146"/>
+        <path class="fil" d="M208 170C220 164 220 182 232 176"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- MARQUEE / STATUS STRIP -->
+<div class="strip">
+  <div class="strip__track">
+    <span>BUILD</span><span>·</span><span>TEST</span><span>·</span><span>ITERATE</span><span>·</span>
+    <span>BUILD</span><span>·</span><span>TEST</span><span>·</span><span>ITERATE</span><span>·</span>
+    <span>BUILD</span><span>·</span><span>TEST</span><span>·</span><span>ITERATE</span><span>·</span>
+    <span>BUILD</span><span>·</span><span>TEST</span><span>·</span><span>ITERATE</span><span>·</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about__head">
+    <p class="eyebrow">01 — About</p>
+    <h2>A club for people who'd rather build the thing than just talk about it.</h2>
+  </div>
+  <div class="about__grid">
+    <p class="about__lede">
+      SATIC brings together students who want hands-on time with electronics,
+      basic engineering, and software — outside of a syllabus. Meetings are
+      spent breadboarding circuits, sketching app ideas on flip-chart paper,
+      and building physical models that prove a concept actually works.
+    </p>
+    <ul class="about__list">
+      <li>
+        <span class="about__num">Hands-on</span>
+        <span class="about__label">Every project starts on a breadboard, not a slide deck.</span>
+      </li>
+      <li>
+        <span class="about__num">Peer-led</span>
+        <span class="about__label">Members teach members — that's most of the curriculum.</span>
+      </li>
+      <li>
+        <span class="about__num">Show, don't tell</span>
+        <span class="about__label">Work gets exhibited, not just submitted.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- WORK / GALLERY -->
+<section class="work" id="work">
+  <div class="about__head">
+    <p class="eyebrow">02 — Work</p>
+    <h2>Recent builds &amp; sessions</h2>
+  </div>
+
+  <div class="work__grid">
+    <figure class="work__item work__item--wide">
+      <img src="assets/activity-03.jpg" alt="A scale architectural model wired with LEDs and a small breadboard robot chassis, part of a prototyping session" loading="lazy">
+      <figcaption>
+        <span class="work__tag">Prototype</span>
+        Scale model wired with LEDs, sensors, and a small wheeled chassis —
+        electronics and physical building in one project.
+      </figcaption>
+    </figure>
+
+    <figure class="work__item">
+      <img src="assets/activity-04.jpg" alt="Close-up detail of the electronics and wiring on the prototype build" loading="lazy">
+      <figcaption>
+        <span class="work__tag">Detail</span>
+        Under the hood: breadboards, jumper wires, and a battery pack doing
+        the actual work.
+      </figcaption>
+    </figure>
+
+    <figure class="work__item">
+      <img src="assets/activity-01.jpg" alt="A member sketching and labelling an app interface on flip-chart paper during a planning session" loading="lazy">
+      <figcaption>
+        <span class="work__tag">Planning</span>
+        Before the code, the paper — wireframing an app idea by hand on
+        flip-chart sheets.
+      </figcaption>
+    </figure>
+
+    <figure class="work__item">
+      <img src="assets/activity-02.jpg" alt="Second angle of a member working through the planning session notes" loading="lazy">
+      <figcaption>
+        <span class="work__tag">Planning</span>
+        Talking through the flow, one sticky note and one argument at a time.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="about__head">
+    <p class="eyebrow">03 — Team</p>
+    <h2>The people behind the projects</h2>
+    <p class="team__note">Member names to be added — see note at the end of this file.</p>
+  </div>
+
+  <div class="team__grid" id="teamGrid">
+    <!-- populated by js/data.js -->
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="join" id="join">
+  <div class="join__inner">
+    <img src="assets/icon-mark.png" alt="SATIC bulb mark" class="join__mark">
+    <h2>Got an idea worth prototyping?</h2>
+    <p>SATIC meets regularly to build, break, and rebuild things. No prior
+      experience required — just curiosity and a willingness to get your
+      hands on a breadboard.</p>
+    <a href="mailto:hello@satic.club" class="btn btn--primary btn--lg">Get in touch</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <img src="assets/icon-mark.png" alt="SATIC bulb mark" class="footer__mark">
+    <span>SATIC</span>
+  </div>
+  <p>Science and Technology Innovation Club</p>
+  <p class="footer__fine">Site built from the club's own project photos.</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
